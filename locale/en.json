@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Shiji · App time",
+    "description": "Open Shiji from More in the left sidebar (pin it to keep it visible) to see your app time today, a 24-hour time ribbon and recent rhythm. Follow apps, pause recording or adjust idle stop. Windows is tested; the macOS sampler is included pending its first CI smoke. Data stays on this computer and the panel follows your DSH theme.",
+    "detail": "docs/DETAIL.md"
+  }
+}

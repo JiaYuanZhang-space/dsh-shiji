@@ -1,0 +1,90 @@
+{
+  "name": "@jiayuanzhang-space/dsh-shiji",
+  "version": "1.0.0",
+  "description": "时迹（Shiji）在 DSH 左侧栏记录你每天在各应用上的真实停留时间：24 小时时间带、关注应用与趋势，本地存储、跨平台、自适应主题。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "engine.js",
+    "platform.js",
+    "client.js",
+    "watchers",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "assets",
+    "screenshots.json",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "test",
+    "scripts",
+    "market"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "app-time",
+    "screen-time",
+    "time-tracking",
+    "productivity",
+    "windows",
+    "macos"
+  ],
+  "author": "JiaYuanZhang-space",
+  "license": "MIT",
+  "homepage": "https://github.com/JiaYuanZhang-space/dsh-shiji#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JiaYuanZhang-space/dsh-shiji.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JiaYuanZhang-space/dsh-shiji/issues"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.3.0-rc.3 || ^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node --test",
+    "verify": "node scripts/verify.mjs",
+    "prepack": "node scripts/verify.mjs",
+    "smoke:watcher": "node scripts/smoke-watcher.mjs"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/react": "16.3.0",
+    "jsdom": "26.1.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "semver": "7.7.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

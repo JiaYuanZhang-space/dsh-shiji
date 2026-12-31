@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <defs>
+    <linearGradient id="shiji-prev-bg" x1="66" y1="28" x2="594" y2="288" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFE"/>
+      <stop offset="1" stop-color="#EEF3FB"/>
+    </linearGradient>
+    <linearGradient id="shiji-prev-blue" x1="66" y1="186" x2="380" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3D7BFF"/>
+      <stop offset="1" stop-color="#2B62E8"/>
+    </linearGradient>
+    <linearGradient id="shiji-prev-mark" x1="58" y1="40" x2="82" y2="70" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3C7BFF"/>
+      <stop offset="1" stop-color="#2559D7"/>
+    </linearGradient>
+    <filter id="shiji-prev-shadow" x="30" y="78" width="600" height="176" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="5" stdDeviation="10" flood-color="#244B8F" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect x="20" y="16" width="600" height="268" rx="24" fill="url(#shiji-prev-bg)" stroke="#D7E2F2" stroke-width="1.5"/>
+
+  <!-- Brand mark and abstract title bars -->
+  <rect x="48" y="38" width="38" height="38" rx="11" fill="#E5EDFF"/>
+  <g transform="translate(55 43.5) scale(0.83)">
+    <path d="M28.4 15.1A10.9 10.9 0 1 0 26.4 23.5" stroke="url(#shiji-prev-mark)" stroke-width="3.25" stroke-linecap="round"/>
+    <path d="M18.1 10.9v7.2l4.6 2.8" stroke="#2A5FDC" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="29" cy="9.2" r="2.35" fill="#2DBE8A"/>
+  </g>
+  <rect x="96" y="43" width="78" height="10" rx="5" fill="#1B2A44"/>
+  <rect x="96" y="60" width="126" height="5" rx="2.5" fill="#93A5BE"/>
+  <rect x="512" y="44" width="88" height="25" rx="12.5" fill="#FFFFFF" stroke="#D5E0EF"/>
+  <circle cx="528" cy="56.5" r="3.5" fill="#2DBE8A"/>
+  <circle cx="528" cy="56.5" r="6" stroke="#2DBE8A" stroke-opacity="0.28"/>
+  <rect x="537" y="53.5" width="46" height="6" rx="3" fill="#6F829C"/>
+  <circle cx="571" cy="56.5" r="1.25" fill="#A9B8CD"/>
+  <circle cx="576" cy="56.5" r="1.25" fill="#A9B8CD"/>
+
+  <!-- Hero card -->
+  <g filter="url(#shiji-prev-shadow)">
+    <rect x="48" y="88" width="356" height="138" rx="15" fill="#FFFFFF" stroke="#DCE5F1"/>
+    <rect x="416" y="88" width="176" height="138" rx="15" fill="#FFFFFF" stroke="#DCE5F1"/>
+  </g>
+  <rect x="64" y="104" width="48" height="6" rx="3" fill="#8294AD"/>
+  <rect x="348" y="104" width="38" height="6" rx="3" fill="#B1C0D4"/>
+
+  <!-- Abstract big duration figures, deliberately text-free -->
+  <rect x="64" y="122" width="34" height="26" rx="7" fill="#1A2A45"/>
+  <rect x="103" y="122" width="18" height="7" rx="3.5" fill="#8FA2BC"/>
+  <rect x="103" y="133" width="14" height="15" rx="5" fill="#1A2A45"/>
+  <rect x="128" y="122" width="18" height="7" rx="3.5" fill="#8FA2BC"/>
+  <rect x="152" y="122" width="26" height="26" rx="7" fill="#2F6BFF"/>
+  <rect x="184" y="122" width="18" height="7" rx="3.5" fill="#8FA2BC"/>
+  <rect x="184" y="133" width="14" height="15" rx="5" fill="#1A2A45"/>
+  <rect x="204" y="122" width="18" height="7" rx="3.5" fill="#8FA2BC"/>
+  <rect x="64" y="158" width="128" height="5" rx="2.5" fill="#D2DDEB"/>
+  <rect x="198" y="158" width="55" height="5" rx="2.5" fill="#E4EBF5"/>
+
+  <!-- Signature 24-hour time ribbon -->
+  <rect x="64" y="184" width="324" height="22" rx="7" fill="#E9EFF8"/>
+  <rect x="67" y="188" width="46" height="14" rx="4" fill="url(#shiji-prev-blue)"/>
+  <rect x="116" y="188" width="28" height="14" rx="4" fill="#2DBE8A"/>
+  <rect x="147" y="188" width="42" height="14" rx="4" fill="#F2AD47"/>
+  <rect x="192" y="188" width="60" height="14" rx="4" fill="#2F6BFF"/>
+  <rect x="255" y="188" width="24" height="14" rx="4" fill="#7B98F5"/>
+  <rect x="282" y="188" width="34" height="14" rx="4" fill="#2DBE8A"/>
+  <rect x="342" y="186" width="1.6" height="18" rx="0.8" fill="#1B2A44"/>
+  <circle cx="342.8" cy="186" r="3" fill="#1B2A44"/>
+  <g fill="#B2C0D4">
+    <rect x="64" y="216" width="18" height="4" rx="2"/>
+    <rect x="140" y="216" width="18" height="4" rx="2"/>
+    <rect x="217" y="216" width="18" height="4" rx="2"/>
+    <rect x="294" y="216" width="18" height="4" rx="2"/>
+    <rect x="370" y="216" width="18" height="4" rx="2"/>
+  </g>
+  <rect x="64" y="203" width="96" height="0" stroke="none"/>
+
+  <!-- Right "right now" card -->
+  <rect x="432" y="104" width="38" height="6" rx="3" fill="#8294AD"/>
+  <circle cx="574" cy="107" r="3" fill="#2DBE8A"/>
+  <rect x="432" y="126" width="38" height="38" rx="11" fill="#E6EEFF"/>
+  <path d="M443 136h16l-16 18h17" stroke="#2F6BFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="480" y="131" width="62" height="8" rx="4" fill="#1B2A44"/>
+  <circle cx="483.5" cy="151" r="2.2" fill="#2DBE8A"/>
+  <rect x="490" y="148.5" width="56" height="5" rx="2.5" fill="#91A3BB"/>
+  <rect x="432" y="182" width="146" height="1" fill="#E5ECF5"/>
+  <rect x="432" y="194" width="51" height="22" rx="7" fill="#F7F9FC" stroke="#DCE5F1"/>
+  <path d="m448 199 2.3 4.7 5.2.8-3.8 3.7.9 5.2-4.6-2.4-4.6 2.4.9-5.2-3.8-3.7 5.2-.8L448 199Z" fill="#F2AD47"/>
+  <rect x="535" y="194" width="43" height="22" rx="7" fill="#FFFFFF" stroke="#D5E0EF"/>
+  <rect x="545" y="201" width="4" height="8" rx="1.4" fill="#1B2A44"/>
+  <rect x="552" y="201" width="4" height="8" rx="1.4" fill="#1B2A44"/>
+  <rect x="560" y="201" width="10" height="5" rx="2.5" fill="#91A3BB"/>
+
+  <!-- Three compact followed-app cards -->
+  <g>
+    <rect x="48" y="240" width="173" height="34" rx="10" fill="#FFFFFF" stroke="#DCE5F1"/>
+    <rect x="58" y="249" width="18" height="18" rx="6" fill="#E6EEFF"/>
+    <path d="M63 254h8l-8 9h9" stroke="#2F6BFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="83" y="252" width="44" height="5" rx="2.5" fill="#1B2A44"/>
+    <rect x="83" y="261" width="26" height="4" rx="2" fill="#A4B4C9"/>
+    <rect x="174" y="260" width="5" height="5" rx="2" fill="#BFD0EB"/>
+    <rect x="182" y="256" width="5" height="9" rx="2" fill="#86A8F7"/>
+    <rect x="190" y="252" width="5" height="13" rx="2" fill="#2F6BFF"/>
+    <rect x="198" y="257" width="5" height="8" rx="2" fill="#86A8F7"/>
+    <rect x="206" y="254" width="5" height="11" rx="2" fill="#BFD0EB"/>
+  </g>
+  <g>
+    <rect x="233" y="240" width="173" height="34" rx="10" fill="#FFFFFF" stroke="#DCE5F1"/>
+    <rect x="243" y="249" width="18" height="18" rx="6" fill="#E8F8F1"/>
+    <circle cx="252" cy="258" r="4.4" fill="none" stroke="#2DBE8A" stroke-width="2"/>
+    <path d="M252 254.5v4l2.5 1.5" stroke="#2DBE8A" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="268" y="252" width="50" height="5" rx="2.5" fill="#1B2A44"/>
+    <rect x="268" y="261" width="30" height="4" rx="2" fill="#A4B4C9"/>
+    <rect x="359" y="260" width="5" height="5" rx="2" fill="#BFD0EB"/>
+    <rect x="367" y="258" width="5" height="7" rx="2" fill="#86A8F7"/>
+    <rect x="375" y="253" width="5" height="12" rx="2" fill="#2F6BFF"/>
+    <rect x="383" y="257" width="5" height="8" rx="2" fill="#86A8F7"/>
+    <rect x="391" y="251" width="5" height="14" rx="2" fill="#2DBE8A"/>
+  </g>
+  <g>
+    <rect x="418" y="240" width="173" height="34" rx="10" fill="#FFFFFF" stroke="#DCE5F1"/>
+    <rect x="428" y="249" width="18" height="18" rx="6" fill="#FFF2DF"/>
+    <path d="M433 263c0-7 3.5-10 8-11-1 4 0 7 2 9-2 1-5 2-10 2Z" fill="#F2AD47"/>
+    <rect x="453" y="252" width="46" height="5" rx="2.5" fill="#1B2A44"/>
+    <rect x="453" y="261" width="22" height="4" rx="2" fill="#A4B4C9"/>
+    <rect x="544" y="260" width="5" height="5" rx="2" fill="#BFD0EB"/>
+    <rect x="552" y="254" width="5" height="11" rx="2" fill="#86A8F7"/>
+    <rect x="560" y="256" width="5" height="9" rx="2" fill="#2F6BFF"/>
+    <rect x="568" y="251" width="5" height="14" rx="2" fill="#2DBE8A"/>
+    <rect x="576" y="257" width="5" height="8" rx="2" fill="#BFD0EB"/>
+  </g>
+</svg>
+

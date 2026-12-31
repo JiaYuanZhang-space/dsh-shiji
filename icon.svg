@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="shiji-clock-stroke" x1="8" y1="7" x2="27" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#2357D4"/>
+    </linearGradient>
+  </defs>
+  <path d="M28.4 15.1A10.9 10.9 0 1 0 26.4 23.5" stroke="url(#shiji-clock-stroke)" stroke-width="3.25" stroke-linecap="round"/>
+  <path d="M18.1 10.9v7.2l4.6 2.8" stroke="#2B5BD7" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="29" cy="9.2" r="2.35" fill="#31B98A"/>
+</svg>
+

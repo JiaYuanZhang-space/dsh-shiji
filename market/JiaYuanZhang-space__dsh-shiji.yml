@@ -1,0 +1,7 @@
+url: https://github.com/JiaYuanZhang-space/dsh-shiji
+name: JiaYuanZhang-space/dsh-shiji
+category: usage
+description:
+  en: Records local foreground app time in a DSH sidebar panel, with a 24-hour ribbon, followed apps, daily history and idle-aware tracking; Windows tested, macOS sampler included pending CI smoke.
+  zh: 在 DSH 左侧栏记录本机应用使用时长，提供 24 小时时间带、关注应用与空闲停表；Windows 已实测，macOS 采样路径已提供并待首次 CI 冒烟确认。
+icon: https://raw.githubusercontent.com/JiaYuanZhang-space/dsh-shiji/main/assets/icon-180.png

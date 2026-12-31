@@ -1,0 +1,56 @@
+name: release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install locked development dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Test, verify, and build tarball
+        shell: pwsh
+        run: |
+          npm test
+          npm run verify
+          New-Item -ItemType Directory -Force -Path dist | Out-Null
+          npm pack --ignore-scripts --pack-destination dist
+          $built = Get-ChildItem dist -Filter '*.tgz' | Select-Object -First 1
+          if (-not $built) { throw 'npm pack did not produce a tarball' }
+          Copy-Item $built.FullName 'dist/dsh-shiji.tgz'
+
+      - name: Publish GitHub Release with the prebuilt tarball
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = "${{ github.ref_name }}"
+          if (gh release view $tag --repo "${{ github.repository }}" 2>$null) {
+            gh release upload $tag 'dist/dsh-shiji.tgz' --repo "${{ github.repository }}" --clobber
+          } else {
+            gh release create $tag 'dist/dsh-shiji.tgz' --repo "${{ github.repository }}" --title "Shiji $tag" --generate-notes
+          }
+
+      # npm publishing is intentionally manual (docs/PUBLISHING.md):
+      # npm publish --access public
+      # The repository's npm identity and provenance must be chosen by the
+      # account owner; do not put an NPM_TOKEN in source control.
+
